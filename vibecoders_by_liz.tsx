@@ -1,48 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import {
-  Sparkles,
-  Rocket,
-  Code2,
-  Database,
-  Palette,
-  CreditCard,
-  Globe,
-  CheckCircle2,
-  Circle,
-  Copy,
-  Check,
-  X,
-  ChevronRight,
-  ChevronLeft,
-  ChevronDown,
-  Search,
-  Sun,
-  Moon,
-  BookOpen,
-  Wrench,
-  Terminal,
-  ListChecks,
-  Lightbulb,
-  AlertTriangle,
-  ArrowRight,
-  Play,
-  Layers,
-  Zap,
-  Award,
-  RotateCcw,
-  ShoppingBag,
-  Flame,
-  Clock,
-  ExternalLink,
-  Heart,
-  Plus,
-  Send,
-  SearchCheck,
-  Download,
-  Share2,
-  FileCode2,
-  ShieldCheck
-} from 'lucide-react';
+
 
 // ============================================================================
 // LOGOTIPO OFICIAL SVG DE "VIBECODERS BY LIZ"
@@ -853,7 +809,7 @@ const ModuleIcon = ({ name, className = 'w-6 h-6' }) => {
 // COMPONENTE PRINCIPAL: App
 // ============================================================================
 
-export default function App() {
+function App() {
   // Estado de tema (Claro cálido por defecto, Dark Mode opcional elegante)
   const [darkMode, setDarkMode] = useState(() => {
     try {
