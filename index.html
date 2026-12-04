@@ -26,18 +26,27 @@
 const Icon = ({ name = "", className = "w-4 h-4 inline-block" }) => (
   <span className={className} aria-hidden="true">•</span>
 );
-const Sparkles = (p) => <Icon {...p} />;
-const Rocket = (p) => <Icon {...p} />;
-const Code2 = (p) => <Icon {...p} />;
-const Database = (p) => <Icon {...p} />;
-const Palette = (p) => <Icon {...p} />;
-const CreditCard = (p) => <Icon {...p} />;
-const Globe = (p) => <Icon {...p} />;
-const CheckCircle2 = (p) => <Icon {...p} />;
-const Circle = (p) => <Icon {...p} />;
-const Copy = (p) => <Icon {...p} />;
-const Check = (p) => <Icon {...p} />;
-const X = (p) => <Icon {...p} />;
+    const Icon = ({ className = "w-4 h-4 inline-block" }) => (
+  <span className={className} aria-hidden="true">•</span>
+);
+
+const iconProxy = new Proxy(
+  {},
+  {
+    get: (_, name) => {
+      if (name === "__esModule") return false;
+      return (props) => <Icon {...props} />;
+    }
+  }
+);
+
+const {
+  Sparkles, Rocket, Code2, Database, Palette, CreditCard, Globe,
+  CheckCircle2, Circle, Copy, Check, X, Flame, ShoppingBag,
+  ArrowRight, ChevronRight, ChevronDown, BookOpen, Terminal,
+  Layers, ShieldCheck, ExternalLink, Sun, Moon, Play, Pause
+} = iconProxy;
+
 
 // ============================================================================
 // LOGOTIPO OFICIAL SVG DE "VIBECODERS BY LIZ"
